@@ -7,7 +7,56 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="robots" content="noindex">
 <title>ASVAB Prep — Air Guard</title>
-<link rel="stylesheet" href="styles.css">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#050505;--panel:#14110a;--gold:#d4af37;--soft:#f0cf6a;--text:#f7f2e6;--muted:#b3aa96;--line:#6b5720;--good:#4fbf7a;--bad:#e2685c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html{background:var(--bg);color-scheme:dark}
+body{margin:0;min-height:100vh;background:radial-gradient(900px 420px at 50% -80px,#2b2207 0,transparent 70%) var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;border-bottom:2px solid var(--gold);position:sticky;top:0;background:var(--bg);z-index:5}
+.top button{background:none;border:0;padding:8px;min-height:44px}
+.brand{font-weight:800;letter-spacing:.08em;color:var(--soft)}.brand b{color:var(--gold)}
+.top nav button{color:var(--soft);font-size:14px}
+main{max-width:640px;margin:0 auto;padding:16px}
+footer{border-top:1px solid var(--line);max-width:640px;margin:0 auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom));color:var(--muted);font-size:12px}
+h1{font-size:28px;line-height:1.2;margin:4px 0 10px;color:var(--soft);text-shadow:0 0 18px #d4af3740}
+h2{font-size:18px;color:var(--gold);margin:24px 0 8px;border-bottom:2px solid var(--gold);padding-bottom:4px}
+h3{font-size:15px;color:var(--soft);margin:14px 0 6px}
+.muted{color:var(--muted);font-size:14px}
+.card{background:var(--panel);border:1px solid var(--gold);border-radius:14px;padding:14px;margin:10px 0}
+.btn{display:block;width:100%;text-align:left;background:var(--panel);border:1.5px solid var(--gold);border-radius:14px;padding:14px;margin:10px 0;min-height:52px}
+.btn small{display:block;color:var(--muted)}
+.btn b,.card b{color:var(--soft)}
+.btn.gold{background:linear-gradient(135deg,#f6dc86,#d4af37 55%,#a8861f);border-color:var(--soft);color:#111;font-weight:700;box-shadow:0 4px 22px #d4af3740}
+.btn.gold small{color:#2a2308}
+.btn:disabled{opacity:.45;cursor:default}
+.center{text-align:center}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{font-size:11px;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:1px 8px;white-space:nowrap}
+.bar{height:6px;background:#332a0e;border-radius:6px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--gold)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--soft)}
+.timer.low{color:var(--bad)}
+.passage{background:var(--panel);border-left:3px solid var(--gold);border-radius:8px;padding:12px;margin:12px 0}
+.q{font-size:19px;font-weight:600;margin:14px 0}
+.choice{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:13px;margin:8px 0;min-height:52px}
+.choice b{color:var(--gold)}
+.q{color:var(--soft)}
+.choice.sel{border-color:var(--soft);background:#3a2e08}
+.choice.right{border-color:var(--good);background:#10231a}
+.choice.wrong{border-color:var(--bad);background:#2a1411}
+.why{border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}
+.good{color:var(--good)}.bad{color:var(--bad)}
+.big{font-size:52px;font-weight:800;color:var(--gold);line-height:1.1}
+details{background:var(--panel);border:1px solid var(--gold);border-radius:12px;margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;color:var(--soft);padding:14px 0;min-height:48px}
+details ul{padding-left:18px}details li{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:12px}
+td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:top}
+td:first-child{color:var(--muted);padding-right:10px;width:40%}
+</style>
 </head>
 <body>
 <header class="top">
